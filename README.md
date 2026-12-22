@@ -1,26 +1,27 @@
-# IAR Smart Cockpit
+# IAR Smart Cockpit 4.7.1
 
-**Windows-PC · Android-Handy und Tablet · Version 2.2.0 zum Testen**
+**Windows x64 mit optionaler Android-Anzeige · Öffentliche Testversion**
 
-Das Cockpit folgt deiner Spielsituation in Star Citizen. Auf dem Pilotensitz siehst du unter anderem Hydrogen Fuel, Quantum Fuel, Boost und Schilde. Nach dem Aussteigen erscheinen die Werte für „Zu Fuß“ oder EVA. Den PC-Monitor wählst du selbst.
+[Windows-Setup herunterladen](https://github.com/IAR-Cescoba/IAR-Smart-Cockpit/releases/download/v4.7.1/IAR-Smart-Cockpit-4.7.1-x64.msi) · [Android-APK](https://github.com/IAR-Cescoba/IAR-Smart-Cockpit/releases/download/v4.7.1/IAR-Smart-Cockpit.apk) · [Anleitung](Anleitung.md) · [SHA-256-Prüfsummen](SHA256SUMS.txt)
 
-**[Windows-Setup herunterladen](https://github.com/IAR-Cescoba/IAR-Smart-Cockpit/releases/download/v2.2.0/IAR-Smart-Cockpit-2.2.0-x64.msi)** · [Android-APK](https://github.com/IAR-Cescoba/IAR-Smart-Cockpit/releases/download/v2.2.0/IAR-Smart-Cockpit.apk) · [Anleitung](Anleitung.md) · [Prüfsummen](SHA256SUMS.txt)
+Das Cockpit zeigt Spiel- und PC-Daten auf deinem Rechner und auf Wunsch auf einem Handy oder Tablet im Heimnetz. Diese Ausgabe läuft ohne Sprachmodell, Sprachausgabe oder KI-Konto. Audiomixer und Soundboard bleiben verfügbar.
 
-![Cockpit auf einem Tablet im Querformat mit simulierten Flugdaten](Cockpit.png)
+![Cockpit mit simulierten Flugdaten](Cockpit.png)
 
-## So startest du
+## In drei Schritten zum Cockpit
 
-1. Lies vor der Installation die [Anleitung mit Voraussetzungen und Datenschutz](Anleitung.md). Installiere das Windows-Setup und starte IAR vom Desktop. Android-App und Anleitung sind im Setup enthalten.
-2. Aktiviere die Spiel-Telemetrie in Star Citizen. Der Assistent zeigt den Weg und prüft die Verbindung. Deine Telemetrie-Passphrase gehört nur in die lokale Windows-App.
-3. Scanne den **Download-Code** mit der normalen Handykamera. Öffne anschließend IAR auf Android und scanne den **privaten Kopplungscode** vom eigenen PC.
-4. Zum Steuern die Aktionen im Spiel und pro Sitzung am PC erlauben. Schließe das Spielmenü. Ein Tipp sendet einen Befehl. Wische nach oben oder tippe auf „↓ Mehr“ für die Türen, NAV, SCM und weitere Funktionen.
+1. **Installieren.** Exportiere beim Update zuerst deine Layouts und beende die alte App auch im Infobereich. Öffne die MSI und starte „IAR Smart Cockpit Public“ vom Desktop. Das Setup enthält auch die APK, die Anleitung und die Lizenzhinweise.
+2. **Verbinden.** Aktiviere die Spiel-Telemetrie in Star Citizen. Trage die Telemetrie-Passphrase ausschließlich am eigenen PC ein. Zum Mitlesen brauchst du keine Freigabe für Spielaktionen.
+3. **Einrichten.** Unter Einstellungen → Profil → Neues Profil kannst du leer anfangen oder das aktuelle Layout kopieren. Die App merkt sich die Auswahl pro Gerät. Dein bisheriges Layout findest du unter „Star Citizen“.
 
-## Was du brauchst
+Für Android beide Geräte auf 4.7.1 aktualisieren. Installiere die APK, erlaube die Heimnetzverbindung am PC und scanne den privaten Kopplungscode mit der Android-App. Die [Anleitung](Anleitung.md) erklärt die optionalen Freigaben für Audio, Tastatur und HUD.
 
-Windows x64 mit WebView2, Star Citizen im unterstützten Zweig sc-alpha-5.0.0 und für die mobile Anzeige Android ab 8 mit aktuellem WebView im selben privaten Heimnetz. Die APK ist fürs Querformat ausgelegt. Es gibt keine native iOS- oder iPadOS-App.
+## Voraussetzungen und Teststand
 
-Dieses kostenlose, unabhängige Fanprojekt wird von RSI und Cloud Imperium Games weder unterstützt noch gebilligt. Der Funktionsumfang hängt von der Spielversion und den verfügbaren Aktionen ab. Windows-Setup ohne Herausgebersignatur. Android-APK mit eigenem Projektschlüssel. Die Bedienung wurde mit simulierten Daten und die Kopplung mit einem lokalen Testclient geprüft. Tests mit echten Android-Geräten stehen noch aus.
+Windows x64 mit Microsoft Edge WebView2 Runtime und ein unterstützter Star-Citizen-Build im Zweig sc-alpha-5.0.0. Optional Android ab 8 mit aktuellem System-WebView im Querformat im selben privaten IPv4-Netz.
 
-Die [Lizenzhinweise](Lizenzen.txt) sind enthalten. Das Repository stellt Downloads und Dokumentation bereit. Die automatisch erzeugten GitHub-Archive enthalten nur diese Projektdateien. Verwende zur Installation die MSI oder APK.
+Die MSI hat keine Herausgebersignatur. Die APK ist mit dem bisherigen Projektschlüssel signiert. Windows-Start, Paketinhalt und Profile wurden geprüft. Die Oberflächentests verwendeten simulierte Spieldaten. Ein Test im laufenden Spiel und auf einem physischen Android-Gerät steht aus.
 
-Für Support und Datenschutz erreichst du IAR-Cescoba über [Issues](https://github.com/IAR-Cescoba/IAR-Smart-Cockpit/issues). Bitte keine persönlichen Daten, QR-Codes oder Passphrasen posten.
+Dieses kostenlose, unabhängige Fanprojekt wird von RSI und Cloud Imperium Games weder unterstützt noch gebilligt. Das Repository enthält Downloads, Dokumentation und [Lizenzhinweise](Lizenzen.txt). Die automatisch erzeugten Quellarchive enthalten keine installierbare App.
+
+[Probleme melden](https://github.com/IAR-Cescoba/IAR-Smart-Cockpit/issues) · Bitte keine persönlichen Daten, QR-Codes oder Passphrasen veröffentlichen.

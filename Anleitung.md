@@ -1,10 +1,10 @@
-# IAR Smart Cockpit 2.2.0
+# IAR Smart Cockpit 4.7.1
 
-Dein Android-Handy oder Tablet zeigt beim Einsteigen das Cockpit und beim Aussteigen die Werte für „Zu Fuß“ oder EVA. Auf dem PC läuft die Verbindung zu Star Citizen. ChatGPT und ein zusätzliches Benutzerkonto brauchst du dafür nicht.
+Die Windows-App zeigt dein Cockpit direkt auf dem PC. Optional kannst du es auf einem Android-Gerät im Heimnetz bedienen. Diese Ausgabe enthält kein Sprachmodell und keine Sprachausgabe. Du brauchst weder ein KI-Konto noch einen API-Schlüssel.
 
 ## Vor der Installation
 
-Kostenloses, unabhängiges Fanprojekt für Star Citizen. Keine Unterstützung oder Billigung durch RSI oder Cloud Imperium Games. Diese Version ist eine Testversion. Getestet wurden die Bedienung mit simulierten Spieldaten und die Kopplung mit einem lokalen Testclient. Der vollständige Test auf verschiedenen echten Android-Geräten steht noch aus.
+Kostenloses, unabhängiges Fanprojekt für Star Citizen. Keine Unterstützung oder Billigung durch RSI oder Cloud Imperium Games. Diese Version ist eine Testversion. Die Oberfläche wurde mit simulierten Spieldaten getestet. Tests im Spiel und mit einem physischen Android-Gerät stehen noch aus.
 
 Du brauchst Windows x64, Microsoft Edge WebView2 Runtime, einen unterstützten Star-Citizen-Build des Zweigs sc-alpha-5.0.0 und optional Android ab 8 mit aktuellem System-WebView im Querformat. Handy und PC müssen im selben privaten IPv4-Netz sein. IAR unterstützt einen PC mit LAN-Kabel und ein Handy im WLAN desselben Routers. Sensoren und Aktionen hängen von Hardware, Spielversion, Schiff und Sitz ab.
 
@@ -12,9 +12,9 @@ Das Windows-Setup hat keine Herausgebersignatur. Die Android-App ist mit dem eig
 
 ## 1 · Windows einrichten
 
-Öffne die MSI-Datei. Sie installiert das Cockpit für dein Windows-Konto einschließlich Android-Datei, Anleitung und Lizenzen. Starte „IAR Smart Cockpit“ vom Desktop. Beim ersten Start öffnet sich die Einrichtung. Oben über „Einrichtung“ kommst du jederzeit zurück.
+Öffne die MSI-Datei. Sie installiert das Cockpit für dein Windows-Konto einschließlich Android-Datei, Anleitung und Lizenzen. Starte „IAR Smart Cockpit Public“ vom Desktop. Beim ersten Start öffnet sich die Einrichtung. Oben über „Einrichtung“ kommst du jederzeit zurück.
 
-Bei einem Update von 2.1 zuerst eigene Profile auf Android über die Einstellungen exportieren und die alte PC-App beenden. Aktualisiere beide Geräte, kopple Android neu und importiere bei Bedarf das Profil. Das Windows-Setup ersetzt die gleichnamige Desktop-Verknüpfung.
+Vor dem Update die bisherigen Profile über die Einstellungen exportieren und die PC-App auch im Infobereich beenden. Das Setup aktualisiert Version 2.2.0. Installiere auf beiden Geräten Version 4.7.1. Die Windows-Ausgaben nutzen denselben lokalen Datenordner und können nur einzeln laufen.
 
 ## 2 · Star Citizen verbinden
 
@@ -31,7 +31,7 @@ Für Touch-Befehle aktiviere zusätzlich „Manuelle Spielaktionen für diese Si
 
 ## 3 · Android installieren und koppeln
 
-Wähle am PC „Einrichtung“ und „Android-App laden“. Scanne den Download-Code mit der normalen Handykamera und öffne die heruntergeladene APK. Bestätige die Installation auf Android. Falls Android für die Installation eine Erlaubnis für diese Quelle verlangt, prüfe die Herkunft und entziehe die Erlaubnis danach wieder. Alternativ findest du die APK über „IAR Android-Datei“ im Windows-Startmenü und kannst sie per USB kopieren.
+Lade IAR-Smart-Cockpit.apk aus dem GitHub-Release oder kopiere sie per USB aus dem Ordner „IAR Android-Datei“ im Windows-Startmenü. Installiere die APK auf Android. Der QR-Code im Cockpit dient nur der Kopplung.
 
 Öffne jetzt die installierte IAR-App auf Android. Wähle am PC „Handy koppeln“ und in der IAR-App „QR scannen“. Erlaube der App den Kamerazugriff. Scanne nur den privaten Kopplungscode deines eigenen PCs. Er gilt einmal für fünf Minuten. Ohne Kamera kannst du den vollständigen Kopplungstext privat übertragen und unter „Ohne Kamera“ einfügen. Teile oder veröffentliche diesen Code niemals.
 
@@ -40,6 +40,20 @@ Wähle am PC „Einrichtung“ und „Android-App laden“. Scanne den Download-
 Schließe das Spielmenü und steige ein. Die Seite „Cockpit“ folgt der Spielsituation. Wische nach oben, drehe das Mausrad oder tippe auf „↓ Mehr“. Unter den Fluginstrumenten findest du unter anderem Türen, Verriegelung, SCM, NAV, VTOL, Radar und Andocken. „↑ Oben“ bringt dich zurück. Die ATC-Anfrage ist noch keine Landefreigabe. Beachte die Antwort im Spiel.
 
 Über „PC-Monitor“ bleiben deine Hardwarewerte sichtbar, bis du wieder „Cockpit“ antippst. Die PC-App darf im Infobereich weiterlaufen. Wenn du sie beendest, verliert Android die Verbindung.
+
+## 5 · Profile und Bedienung
+
+Öffne die Einstellungen und wähle „Profil · Star Citizen“. Mit „Neues Profil“ startest du mit einer leeren Seite oder kopierst das aktuelle Layout. Tippe auf einen Profilnamen, um zu wechseln. Die letzte Auswahl bleibt pro Gerät gespeichert. Das ursprüngliche Profil ist vor dem Löschen geschützt.
+
+Seiten, Kacheln, Design, Hintergrund, Schnellzugriff und „Mein Deck“ lassen sich je Profil ändern. Die Verbindung, das Flugbuch und die Audioeinstellungen bleiben gemeinsam. Der Export sichert das aktuelle Seitenlayout. Bilder, Audio und die vollständige Profilliste sind darin nicht enthalten.
+
+Die Hologramm-Anzeige unter „Zu Fuß“ ist eine Vorschau mit optionaler manueller Eingabe. Sie zeigt keine live erkannten Ausrüstungsdaten.
+
+## Freigaben am PC
+
+Erlaube Audio, Tastenkürzel oder Programmstarts nur bei Bedarf. Freigaben gelten für gekoppelte Geräte. Im Audiobereich kannst du die Lautstärke ändern und eigene Audiodateien nutzen. Prüfe vor dem Teilen, welche Geräte, Programme und Dateinamen sichtbar sind.
+
+Die optionale HUD-Funktion kann einen gewählten Bildschirmbereich im Flug an gekoppelte Geräte übertragen. Andere Einblendungen im gewählten Bereich können sichtbar sein. Unter „HUD“ kannst du die Auswahl löschen. Nutze das Cockpit nur im eigenen privaten Netz.
 
 ## Wenn etwas fehlt
 
