@@ -1,8 +1,18 @@
 # IAR Smart Cockpit 4.7.1
 
-**Windows x64 mit optionaler Android-Anzeige · Öffentliche Testversion**
+**Windows x64 · Android · iPhone und iPad · Öffentliche Testversion**
 
-[Windows-Setup herunterladen](https://github.com/IAR-Cescoba/IAR-Smart-Cockpit/releases/download/v4.7.1/IAR-Smart-Cockpit-4.7.1-x64.msi) · [Android-APK](https://github.com/IAR-Cescoba/IAR-Smart-Cockpit/releases/download/v4.7.1/IAR-Smart-Cockpit.apk) · [Anleitung](Anleitung.md) · [SHA-256-Prüfsummen](SHA256SUMS.txt)
+## Welche Datei brauche ich?
+
+| Gerät | Download | Erste Schritte |
+| --- | --- | --- |
+| Windows x64 | [Windows-Setup (MSI)](https://github.com/IAR-Cescoba/IAR-Smart-Cockpit/releases/download/v4.7.1/IAR-Smart-Cockpit-4.7.1-x64.msi) | Auf dem PC installieren und starten. Das Windows-Cockpit liefert die Daten für beide mobilen Varianten. |
+| Android | [Android-App (APK)](https://github.com/IAR-Cescoba/IAR-Smart-Cockpit/releases/download/v4.7.1/IAR-Smart-Cockpit.apk) | Auf dem Smartphone oder Tablet installieren und im Heimnetz koppeln. |
+| iPhone und iPad | [iOS-Einrichtung (ZIP)](https://github.com/IAR-Cescoba/IAR-Smart-Cockpit/releases/download/v4.7.1/IAR-Cockpit-iOS.zip) | Am Windows-PC entpacken und **IAR-Cockpit-iOS.html** öffnen. [Anleitung zur Web-App](iOS/README.md) |
+
+Die iOS-Web-App ist eine Testversion. Das persönliche Profil wird lokal erstellt und enthält das Stammzertifikat deines PCs. Zertifikatsvertrauen gilt auf dem gesamten Gerät. Prüfe das Profil vor der Installation und gib es nicht weiter. Der Gerätetest steht noch aus.
+
+[Windows und Android einrichten](Anleitung.md) · [Prüfsummen für Windows und Android](SHA256SUMS.txt) · [iOS-Prüfsumme](https://github.com/IAR-Cescoba/IAR-Smart-Cockpit/releases/download/v4.7.1/iOS-SHA256.txt)
 
 Das Cockpit zeigt Spiel- und PC-Daten auf deinem Rechner und auf Wunsch auf einem Handy oder Tablet im Heimnetz. Diese Ausgabe läuft ohne Sprachmodell, Sprachausgabe oder KI-Konto. Audiomixer und Soundboard bleiben verfügbar.
 
@@ -25,3 +35,4 @@ Die MSI hat keine Herausgebersignatur. Die APK ist mit dem bisherigen Projektsch
 Dieses kostenlose, unabhängige Fanprojekt wird von RSI und Cloud Imperium Games weder unterstützt noch gebilligt. Das Repository enthält Downloads, Dokumentation und [Lizenzhinweise](Lizenzen.txt). Die automatisch erzeugten Quellarchive enthalten keine installierbare App.
 
 [Probleme melden](https://github.com/IAR-Cescoba/IAR-Smart-Cockpit/issues) · Bitte keine persönlichen Daten, QR-Codes oder Passphrasen veröffentlichen.
+
